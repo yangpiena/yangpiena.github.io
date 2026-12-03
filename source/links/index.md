@@ -46,25 +46,22 @@ description:
 |     |     |     |     |
 | --- | --- | --- | --- |
 | [网易云音乐](http://music.163.com)         | [明明音乐](https://music.lzmhhh.com) | [千千音乐](https://music.91q.com/)  | [9天音乐](http://www.9sky.com/)    |
-| [枫叶音乐盒](https://mu-jie.cc/musicBox/)  | [极客音乐](https://bestgeek.org/music) |                                    | [白噪音](https://freemind.fit/)    |
-| [全网免费音乐搜索汇总](https://iui.su/2217/) | [音乐榜](https://www.mp3b.com/)       | [铜钟音乐官网](https://tonzhon.com/) | [闪闪音乐网](https://www.33ve.com/) |
+| [全网免费音乐搜索汇总](https://iui.su/2217/) |  | [铜钟音乐官网](https://tonzhon.com/) | [闪闪音乐网](https://www.33ve.com/) |
 
 
 ## 电影
 |     |     |     |     |
 | --- | --- | --- | --- |
-| [映像讯](http://mkv.cn/)                 | [影视森林](http://www.549.tv/)                                     | [甲方导航](https://jiafangbb.com/tv) | [免费的在线影视网站汇总](https://iao.su/531/)   |
-| [美剧粉](http://www.mjf2020.com/)        | [HDmoli](https://molicp.com/)                                     | [4kHDR世界](https://www.4khdr.cn/)  | [注释影视](https://gaze.run/)            |
-| [可可影视](https://www.keke9.com/)       | [可可影视](https://www.keke12.com:51111)                            | [可可影视](https://www.keke13.com)   | [可可影视](https://www.keke14.com)       |
-| [lemonlive](https://lemonlive.deno.dev) | [24 小时恐怖片直播间](http://xn--24-eo1di1mji74uznc0x5b2tjq81f.com/) | [柯南导航页](https://20s.top/)        | [金牌影院](https://fjvtw.com/)           |
-| [4K指南](https://xuexizhinan.com/)       | [简单TV](https://jiandantv.com/)                                   | [发现TV](https://faxiantv.com/)      | [亿苯正经的Alist库](https://pan.lm379.cn/) |
-| [嘀嗒影视](https://www.didahd.pro/)      | [美剧2046](https://www.mj2046.cc/) | | |
+| [影视森林](http://www.549.tv/)           | [柯南导航页](https://20s.top/)         | [甲方导航](https://jiafangbb.com/tv) | [免费的在线影视网站汇总](https://iui.su/531)   |
+| [美剧粉](http://www.mjf2020.com/)        | [HDmoli](https://molicp.com/)        | [4kHDR世界](https://www.4khdr.cn/)  | [美剧2046](https://www.mj2046.cc/) |
+| [可可影视](https://www.keke9.com/)       | [可可影视](https://www.kkys25.com)   | [可可影视](https://www.keke14.com)    | [24 小时恐怖片直播间](http://xn--24-eo1di1mji74uznc0x5b2tjq81f.com/) |
+| [简单TV](https://jiandantv.com/)        | [发现TV](https://faxiantv.com/)      | [嘀嗒影视](https://www.didahd.pro/)   | [亿苯正经的Alist库](https://pan.lm379.cn/) |
 
 
 ## 游戏
 |     |     |     |     |
 | --- | --- | --- | --- |
-| [云·原神](https://ys.mihoyo.com/cloud/?utm_source=default#/) | [米游社](https://www.miyoushe.com/ys/)   | [三国杀](http://web.sanguosha.com/) | [蜀门私服](https://222sm.com/) |
+| [云·原神](https://ys.mihoyo.com/cloud/?utm_source=default#/) | [米游社](https://www.miyoushe.com/ys/)   | [蜀门私服](https://222sm.com/) | |
 | [小霸王](https://www.yikm.net/)                              | [理想在线游戏](https://game.52python.cn/) | [摸鱼游戏](https://poki.com/)       | |
 
 
@@ -155,7 +152,7 @@ description:
 | [软猫下载](https://www.softmall.net/)                        | [软件鸭](https://ruanjianya.net/)                          | [Puresys](https://www.puresys.net/)                | [六一库](https://www.61ku.com/software)               |
 | [浏览迷](https://liulanmi.com/)                             | [Chrome浏览器插件下载中心](https://www.chajian5.com/)        | [Greasy Fork 用户脚本](https://greasyfork.org/zh-CN) | [TamperMonkey TM中文网](https://www.tampermonkey.cn/) |
 | [阅读APP](http://www.legado.top)                            | [阅读及TTS资源](https://www.123pan.com/s/6chuVv-yiqWd.html) | [MultiTTS 安卓离线语音](https://iui.su/3680/)        | |
-| [聚合 TvBox 全链路资源](https://www.yxzhi.com/tvbox)          | | | |
+| [聚合 TvBox 全链路资源](https://www.yxzhi.com/tvbox)          | [TVBox](https://zoo.ink/tvbox.html) | | |
 | [科学上网](https://hideip.network/)                          | [极光VPN](https://github.com/getaurora/download)           | [瓦特工具箱](https://steampp.net/)                  | |
 | [IDM蓝奏云下载地址](https://ruanjianya.lanzoum.com/b02w5s0oh) | [文件加速下载](https://b.dalao.ru/g/)                       | [文件下载服务](https://down.nigx.cn/)                | |
 | [开源项目推荐与自托管社区](https://zendot.org/)                | | | |
@@ -169,7 +166,7 @@ description:
 | [全历史](https://www.allhistory.com/)        | [古韵书阁](https://oldbook.space/)              | [JOJO看报](https://reader.jojokanbao.cn/)         | [互联网知识地图](https://yunyinghui.feishu.cn/wiki/QrvDwaNt4icE2qkZTPSccNKInhh) |
 | [Z-Library发布页](https://zlibrary.me/)      | [SaltyLeo 的书架](https://book.tstrs.me/search) | [读书派](https://www.dushupai.com/)               | [豆瓣读书](https://book.douban.com/) |
 | [520小说网](https://www.txt520.org/)         | [七彩英语](http://www.qcenglish.com/)           |
-| [瑞文网教材](https://www.ruiwen.com/jiaocai/) | [人教版中小学教材](https://bp.pep.com.cn/jc/)    | | |
+| [瑞文网教材](https://www.ruiwen.com/jiaocai/) | [人教版中小学教材](https://bp.pep.com.cn/jc/)    | [中小学教材电子版](https://jc.pep.com.cn) | |
 | [赛博禅师](https://askamonk.online/)         | [秘密花园](http://www.yini.org)                 | [金句盲盒](http://jinju.yotooapp.com/)          | |
 
 
